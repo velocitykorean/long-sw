@@ -647,7 +647,39 @@
     {
       "category": "Growth",
       "date": "2026-11-29"
+    },
+    {
+      "category": "Confidence",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Forgiveness",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Inner Peace",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-01"
     }
   ],
-  "last_updated": "2026-11-29T23:00:40.366697"
+  "last_updated": "2026-12-01T07:32:12.994081"
 }
