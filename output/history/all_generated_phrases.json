@@ -21583,7 +21583,399 @@
       "transliteration": "KUSHIKA kwako kunaHUSIKA, SHIKILIA IMARA.",
       "category": "Strength",
       "generated_at": "2026-12-04T23:40:07.133991"
+    },
+    {
+      "english": "I feel safe for the first time.",
+      "swahili": "Najisikia salama kwa mara ya kwanza.",
+      "transliteration": "NaJISIKIA saLAMA kwa maRA ya KWANZA.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I’m touched, it really means a lot.",
+      "swahili": "Nimeguswa, inamaanisha sana kwangu.",
+      "transliteration": "NiMEguswa, i-NAmaanisha SAna kwangu.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "Right now, I feel unsteady inside.",
+      "swahili": "Kwa sasa, nafsi yangu haina utulivu.",
+      "transliteration": "Kwa SAZA, NAfsi yangu HAIna uTULIVU.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I can feel my anger cooling down.",
+      "swahili": "Ninaona hasira yangu inapoa.",
+      "transliteration": "Ni-naoNA haSIRA yangu i-naPOA.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I’m trying not to panic.",
+      "swahili": "Najaribu kutopiga hofu.",
+      "transliteration": "Na-jaRIBU ku-to-PIGA HO-FU.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "My mind keeps racing, again.",
+      "swahili": "Akili yangu inazubaa bila kukoma.",
+      "transliteration": "A-Ki-li yangu i-NA-zuBA bila ku-KOma.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I feel like crying, but quietly.",
+      "swahili": "Nina hisia ya kulia, lakini kimya kimya.",
+      "transliteration": "Na-na hisiA ya ku-LIA, lakini KI-mya KI-mya.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I fall for your kindness, again.",
+      "swahili": "Ninaanguka kwa fadhili zako, tena.",
+      "transliteration": "Ninaanguka kwa FAH-Di-li za-KO, TEN-a.",
+      "category": "Love",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "Your hugs feel like home to me.",
+      "swahili": "Mikumbatio yako hunipa hisia ya nyumbani.",
+      "transliteration": "Mi-KUM-ba-toi ya-KO huNIPA HI-sia ya NYU-ba-mba.",
+      "category": "Love",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I love how you listen first.",
+      "swahili": "Nakupenda jinsi unavyosikiliza kwanza.",
+      "transliteration": "Na-ku-PEN-da juu ya unavy-oSI-Ki-li-za KWANZA.",
+      "category": "Love",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "Let me spoil you today.",
+      "swahili": "Leo nitakuarifu kwa upendo, nakutunza.",
+      "transliteration": "LE-o ni-ta-ku-A-Ri-fi kwa u-PEN-do, na-ku-TUN-za.",
+      "category": "Love",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "You make my worries shrink.",
+      "swahili": "Unapunguza wasiwasi wangu.",
+      "transliteration": "Un-a-PU-ku-za wa-SI-wi-si wangu.",
+      "category": "Love",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I want to celebrate you.",
+      "swahili": "Ninataka kusherehekea kila jambo kuhusu wewe.",
+      "transliteration": "Nin-a-TAKA ku-SHE-re-he-KA KI-la JAM-bo kuhusu WE-we.",
+      "category": "Love",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "When you smile, I breathe easier.",
+      "swahili": "Ukicheka, napumua kwa urahisi.",
+      "transliteration": "U-Ki-che-ka, na-PU-mua kwa u-ra-HI-si.",
+      "category": "Love",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I’m grateful we chose each other.",
+      "swahili": "Ninashukuru kwa sababu tulichagua kuwa marafiki.",
+      "transliteration": "Ni-na-SHU-KU-RU kwa Saa-bu tu-li-CHAGU-a kuwa ma-RA-fi-ki.",
+      "category": "Friendship",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "You understand me without explaining.",
+      "swahili": "Unanielewa bila kunielezea.",
+      "transliteration": "U-na-ni-E-le-wa bila ku-ni-e-LE-za.",
+      "category": "Friendship",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "Good friends check on your heart.",
+      "swahili": "Marafiki wazuri huangalia moyo wako.",
+      "transliteration": "Ma-ra-fi-ki wa-ZU-ri hu-aNGA-li-a mo-yo wa-ko.",
+      "category": "Friendship",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "Let’s walk this week together.",
+      "swahili": "Tu-tembee pamoja wiki hii.",
+      "transliteration": "Tu-tem-bee pa-MO-ja wi-ki hii.",
+      "category": "Friendship",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I’ve got your back, quietly.",
+      "swahili": "Niko bega kwa bega nawe, kwa utulivu.",
+      "transliteration": "Ni-ko BE-ga kwa BE-ga na-we, kwa u-TU-lu-ivu.",
+      "category": "Friendship",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "Send me voice notes, anytime.",
+      "swahili": "Tuma sauti fupi, wakati wowote.",
+      "transliteration": "Tu-ma SAU-ti FU-pi, wa-kti wo-wo-te.",
+      "category": "Friendship",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I trust your judgment, always.",
+      "swahili": "Naamini maamuzi yako, kila wakati.",
+      "transliteration": "Na-A-mi-ni ma-a-zu-mi ya-ko, ki-la wa-kti.",
+      "category": "Friendship",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "Ayo, come here real quick",
+      "swahili": "Ayo, njoo hapa haraka kidogo",
+      "transliteration": "Ayo, NJOO hapa HARAKA kidogo",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I heard you, say it again",
+      "swahili": "Nimesikia, sema tena",
+      "transliteration": "Nimesikia, sema TENA",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "You good? No, seriously",
+      "swahili": "Uko sawa, kweli?",
+      "transliteration": "Uko SAWA, KWELI?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "That smell is wild today",
+      "swahili": "Harufu hiyo leo imenishika",
+      "transliteration": "HARUfu hiyo LEO imenishika",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "Don’t talk to me like that",
+      "swahili": "Usinizungumza hivyo",
+      "transliteration": "Usinzungumza HIVYO",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "You’re moving mad fast",
+      "swahili": "Unapiga hatua kwa kasi sana",
+      "transliteration": "Unapiga HATUA kwa kasi SANA",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "My phone is dead, hold up",
+      "swahili": "Simu yangu imekufa, subiri",
+      "transliteration": "SIMU yangu imekufa, SUBIRI",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "My purpose is to make it count.",
+      "swahili": "Kusudi langu ni kufanya ijikaze.",
+      "transliteration": "KU-su-di LANG-u ni fa-NYA i-jI-ka-ze",
+      "category": "Purpose",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I’m here to create real change.",
+      "swahili": "Nipo hapa kuleta mabadiliko ya kweli.",
+      "transliteration": "ni-PO HA-pa ku-LE-ta ma-bi-LI-ko ya KWE-li",
+      "category": "Purpose",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "This has to lead somewhere.",
+      "swahili": "Kitu hiki lazima kiende mahali.",
+      "transliteration": "KI-tu hi-ki LA-zima KI-EN-de ma-ha-li",
+      "category": "Purpose",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "Let’s name the outcome we want.",
+      "swahili": "Tuseme wazi matokeo tunayotaka.",
+      "transliteration": "TU-se-me wa-zi ma-ta-OK-o tu-na-yo-TA-ka",
+      "category": "Purpose",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "My focus is progress, not perfection.",
+      "swahili": "Ninalenga maendeleo, si ukamilifu.",
+      "transliteration": "ni-na-LEN-ga ma-a-ZE-o, si u-ka-mi-LI-fu",
+      "category": "Purpose",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I’m choosing this path on purpose.",
+      "swahili": "Nimechagua njia hii kwa makusudi.",
+      "transliteration": "ni-me-CHA-gua ni-ya hi i kwa ma-KU-su-di",
+      "category": "Purpose",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I want a plan with heart.",
+      "swahili": "Nataka mpango wenye roho.",
+      "transliteration": "na-TA-ka mPAn-go wenye RO-ho",
+      "category": "Purpose",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I keep my hope close, today.",
+      "swahili": "Naweka tumaini langu karibu, leo.",
+      "transliteration": "Naweka TUMAINI langu karibu, LEO.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "Hope helps me take the next step.",
+      "swahili": "Tumaini hunisaidia kuchukua hatua inayofuata.",
+      "transliteration": "TUMAINI hunisaidia kuchukua HATUA inayofuata.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I’m not done yet, and I know.",
+      "swahili": "Sijakata tamaa bado, na najua.",
+      "transliteration": "Sijakata TAMAa bado, na NAJUA.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "Even tough moments pass, I remind myself.",
+      "swahili": "Hata nyakati ngumu hupita, najiambia.",
+      "transliteration": "Hata NYAKATI ngumu hupita, najiambia.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I choose to hope before results.",
+      "swahili": "Ninachagua kutumaini kabla ya matokeo.",
+      "transliteration": "Ninachagua kutuMAINI kabla ya MAteokeo.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I’m watering hope with small actions.",
+      "swahili": "Ninalime tumaini kwa vitendo vidogo.",
+      "transliteration": "Ninalime TUMAINI kwa VITENDO VIDOGO.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "There’s light ahead, even if faint.",
+      "swahili": "Kuna mwanga mbele, hata ukiwa hafifu.",
+      "transliteration": "Kuna MWANGA mbele, hata ukiwa HAFIFU.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I unwind with mindful coloring",
+      "swahili": "Naliachia mawazo yangu kwa kuchorea kwa kuzingatia",
+      "transliteration": "naLiaChiA maWaZo yangu kwa CHORea kwa kuZINGA TiA",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "Tea and a book on my couch",
+      "swahili": "Chai na kitabu kwenye kochi langu",
+      "transliteration": "CHAI na kiTAA bu kwenye KOH chi langu",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I call my friend and laugh",
+      "swahili": "Nampigia simu rafiki yangu, tunacheka",
+      "transliteration": "nam-PI-ia SI mu ra-fiki yangu, tu-na-che-ka",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I play cards with my roommates",
+      "swahili": "Nacheza kadi na wenzangu wa chumba",
+      "transliteration": "na-CHAE za KA di na wen-za-ngu wa CHUM ba",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I organize my desk, slowly",
+      "swahili": "Naupanga meza yangu polepole",
+      "transliteration": "na-u-PAN ga me-za yangu PO le pole",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I cook breakfast even on weekdays",
+      "swahili": "Nipikie kifungua kinywa hata siku za kazi",
+      "transliteration": "ni-Pi-kie ki-FUnguA kiNYWA HATA SI ku za KAZI",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I watch the sunset without my phone",
+      "swahili": "Natazama machweo bila simu yangu",
+      "transliteration": "na-TAZAma MACH weo bi-la SI mu yangu",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "Hi, how do you feel today?",
+      "swahili": "Habari, una jisikiaje leo?",
+      "transliteration": "Ha-Ba-RI, una ji-si-ki-a-je LEO?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "Good to see you, really good.",
+      "swahili": "Nimefurahi kukuona, kweli.",
+      "transliteration": "Ni-me-fu-ra-hi ku-KU-o-na, KWELI.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "Do you speak Swahili, by chance?",
+      "swahili": "Unazungumza Kiswahili, kwa bahati?",
+      "transliteration": "U-na-zu-nGU-mza KI-SWA-hi-li, kwa BA-ha-ti?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "I’m meeting new people today.",
+      "swahili": "Leo ninakutana na watu wapya.",
+      "transliteration": "LEO ni-na-ku-ta-na na WA-tu wa-PYA.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "What brings you out this evening?",
+      "swahili": "Ni nini kimekuleta hapa jioni hii?",
+      "transliteration": "NI ni-ni ki-me-ku-le-ta HA-pa JO-ni hi-i?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "Can we exchange greetings, please?",
+      "swahili": "Tunaweza kubadilishana salamu, tafadhali?",
+      "transliteration": "Tuu-na-we-za ku-BA-di-lish-a-na SA-la-mu, ta-FADH-a-li?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-05T22:57:11.672002"
+    },
+    {
+      "english": "How’s your family doing these days?",
+      "swahili": "Familia yako inaendeleaje siku hizi?",
+      "transliteration": "Fa-mi-li-a ya-ko i-na-EN-de-le-a-je si-ku hi-zi?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-05T22:57:11.672002"
     }
   ],
-  "last_updated": "2026-12-04T23:40:07.133991"
+  "last_updated": "2026-12-05T22:57:11.672002"
 }
