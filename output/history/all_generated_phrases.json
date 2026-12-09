@@ -22759,7 +22759,399 @@
       "transliteration": "Na-aMI-ni U-BON-GO wangu u-ta-EN-DE-lea ku-ni-FUATA.",
       "category": "Confidence",
       "generated_at": "2026-12-08T05:33:18.799445"
+    },
+    {
+      "english": "I forgive you, really, thank you.",
+      "swahili": "Ninakusamehe, kweli, asante.",
+      "transliteration": "Ninakusamehe, KWELI, aSANTe.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "I’m ready to heal, not argue.",
+      "swahili": "Niko tayari kupona, si kupigana.",
+      "transliteration": "NiKO TAYARI kuPONa, si kuPiGANA.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "I want peace, so I forgive.",
+      "swahili": "Nataka amani, kwa hiyo nasamehe.",
+      "transliteration": "NaTAka aMANi, kwa HIYO naSAmehe.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Let’s talk kindly, then move forward.",
+      "swahili": "Tuongee kwa upole, kisha tuende mbele.",
+      "transliteration": "TuonGeE kwa uPOLe, KIsha tuENde mbele.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "I forgive you, but I’ll watch my limits.",
+      "swahili": "Ninakusamehe, lakini nitakuwa makini na mipaka yangu.",
+      "transliteration": "Ninakusamehe, lakini niTAkuwa maKIni na MIpaKA yangu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "I’m not keeping score anymore, ever.",
+      "swahili": "Sihifadhi tena hesabu, kamwe.",
+      "transliteration": "SiHIFaDhi teNa HEsaBU, kaMWA.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Thanks for the effort, I forgive.",
+      "swahili": "Asante kwa juhudi, nakusamehe.",
+      "transliteration": "A-SANte kwa JUhudi, naKUSamehe.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Look around, unclutter your mind",
+      "swahili": "Tazama kote, punguza msongo wa mawazo",
+      "transliteration": "Ta-ZA-ma KO-te, PU-pu-za MSON-go wa MAa-zo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Feel your breath, then return",
+      "swahili": "Hisi pumzi, kisha urudi kwenye hapa",
+      "transliteration": "HI-si PUM-zi, KI-sha u-RU-di KI-kwen-gwe HA-pa",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Soften your belly, make space inside",
+      "swahili": "Pumua, kisha acha tumbo lipumzike",
+      "transliteration": "PU-mua, KI-sha Acha tum-bo li-PUM-zi-ke",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Relax your palms, they don't have to hold",
+      "swahili": "Lainisha mikono yako, si lazima ushike kitu",
+      "transliteration": "Lai-NI-sha mi-KO-no ya-ko, si LAzima u-SHI-ke KI-tu",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Let your shoulders breathe too",
+      "swahili": "Pumua kwenye mabega, uyapunguze",
+      "transliteration": "PU-mu-a KI-kwen-gwe maBE-ga, u-ya-PUNG-u-ze",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Notice your temperature right now",
+      "swahili": "Tambua joto au baridi mwilini mwako",
+      "transliteration": "Tan-BUA JO-to au BA-ri-di mwi-li-ni mwa-ko",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Name your inner weather, gently",
+      "swahili": "Taja hali ya ndani bila kujilazimisha",
+      "transliteration": "TA-ja ha-LI ya DNAn-i bi-la ku-ji-LAZi-misha",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Is this medicine over the counter?",
+      "swahili": "Dawa hii inapatikana bila agizo?",
+      "transliteration": "Dawa hii inapatikana bila a-GIZO?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "I need a stronger dose, please.",
+      "swahili": "Naomba dozi yenye nguvu zaidi, tafadhali.",
+      "transliteration": "Naom-ba DOZI yenye NGu-ngu ZAIDI, ta-fADH-ali.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Can you help me choose the right one?",
+      "swahili": "Naomba mnisaidie kuchagua inayofaa, sawa?",
+      "transliteration": "Naom-ba mni-saIDIe ku-CHAGUA i-NAYO-FaA, SAwa?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "What symptoms mean I should come back?",
+      "swahili": "Ni dalili gani zinanifanya nirudi haraka?",
+      "transliteration": "Ni daLILI gani zi-nani-FaYa ni-RUdi haRAka?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Is it okay to take this at night?",
+      "swahili": "Naweza kuitumia usiku, itakuwa sawa?",
+      "transliteration": "Na-weza kui-TUMi-a USIku, itakuwa SAwa?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Do you have a liquid version?",
+      "swahili": "Mnayo toleo la kinywaji?",
+      "transliteration": "Mna-yo to-le-o la kinYWaJI?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "I’m allergic to certain medicines.",
+      "swahili": "Nina mzio wa dawa fulani.",
+      "transliteration": "Nina m-ZIO wa DAwa fu-LA-ani.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "I hear my alarm, then snooze.",
+      "swahili": "Ninasikia kengele, kisha napumzika kidogo.",
+      "transliteration": "NINA-sikia KEN-GELE, KISHA na-PUMZ-i-ka kiDOGO.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "I get dressed for the day.",
+      "swahili": "Navaa nguo za siku yangu.",
+      "transliteration": "na-VA-a NGUO za SI-KU YAN-gu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "I drink tea slowly, no rush.",
+      "swahili": "Ninakunywa chai taratibu, bila haraka.",
+      "transliteration": "na-KUNY-wa CHA-yi ta-RA-tibu, bi-la ha-ra-ka.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "I tidy my desk before work.",
+      "swahili": "Nafinaya dawati langu kabla ya kazi.",
+      "transliteration": "na-FI-NA-ya DA-wa-ti LAN-gu KA-bla ya KA-zi.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "I make a checklist for today.",
+      "swahili": "Nafanya orodha fupi ya leo.",
+      "transliteration": "na-FANya O-RODHA fu-pi ya-LEO.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "I grab my keys and wallet.",
+      "swahili": "Ninachukua funguo na pochi yangu.",
+      "transliteration": "na-NA-CHU-ku-a FUN-guo na PO-chi YAN-gu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "I water the plants after breakfast.",
+      "swahili": "Nawagilia mimea baada ya kifungua kinywa.",
+      "transliteration": "na-WA-GI-li-a MI-mea BA-da ya ki-FI-ngu-a kiNY-wa.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Choose truth, not quick comfort.",
+      "swahili": "Chagua ukweli, si faraja ya haraka.",
+      "transliteration": "ChAGua UKweli, si faRAja ya HARAka.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Let your character lead, not your mood.",
+      "swahili": "Tabia yako iwe mbele, si hisia zako.",
+      "transliteration": "TaBIA yako iwe MBELE, si HI-sia zako.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Protect your energy, set clean limits.",
+      "swahili": "Linda nguvu zako, weka mipaka iliyo safi.",
+      "transliteration": "LINda NGuvu zaKO, WEka miPAka iLIyo SAfi.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Don’t carry grudges, carry lessons.",
+      "swahili": "Usibebe chuki, beba masomo.",
+      "transliteration": "U-siBEbe CHUki, beBA maSOmo.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Ask, then listen, before you decide.",
+      "swahili": "Uliza, kisha sikiliza, kabla ya kuamua.",
+      "transliteration": "uLIza, KIsha siKIliZa, kaBLA ya kuAamua.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Slow down, and you’ll see options.",
+      "swahili": "Punguza mwendo, utaona njia zaidi.",
+      "transliteration": "PUnguza MweNdo, u-taONA NJi-a ZAidi.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Your future notices your daily choices.",
+      "swahili": "Mustakabali wako unatazama maamuzi yako ya kila siku.",
+      "transliteration": "mus-ta-kaBAli waKO u-naTAza-ma maAamuzi yaKO ya ki-la SIku.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Does this bus have air conditioning?",
+      "swahili": "Basi hii ina kiyoyozi?",
+      "transliteration": "BA-si hii INA kiyoyozi?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Please mind my backpack, thanks.",
+      "swahili": "Tafadhali jali mkoba wangu, asante.",
+      "transliteration": "TA-fa-dha-li JAL-i M-KO-ba wangu, aSANTE.",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "How do I buy a ticket here?",
+      "swahili": "Ninawezaje kununua tiketi hapa?",
+      "transliteration": "Ni-na-we-za-je KU-Nu-nua TI-ke-ti HAPA?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Can I pay with mobile money?",
+      "swahili": "Naweza kulipa kwa simu ya mkononi?",
+      "transliteration": "Na-we-za ku-LI-pa kwa SI-mu ya MKo-no-ni?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Is there a direct route to town?",
+      "swahili": "Kuna njia ya moja kwa moja mjini?",
+      "transliteration": "KU-na NIA-ya MO-ja kwa MO-ja MJINi?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Where do I stand for the next bus?",
+      "swahili": "Ninasimama wapi kusubiri basi ijayo?",
+      "transliteration": "Ni-na-SI-ma-ma WAPI ku-SUBIR-i BA-si I-ja-yo?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "What lane should we queue in?",
+      "swahili": "Tunaweka foleni kwenye njia ipi?",
+      "transliteration": "Tu-na-we-ka fo-LE-ni kwenye NA-chi pi?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "I needed this good energy, thank you",
+      "swahili": "Nimehitaji nishati nzuri hivi, asante",
+      "transliteration": "NimeHITaji niSHATI nzuri hi-vi, aSANte",
+      "category": "Joy",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Your voice makes everything feel bright",
+      "swahili": "Sauti yako inafanya kila kitu kiwe chema",
+      "transliteration": "SAUti yaKO inaFAna kiLA KItu kiwe cheMA",
+      "category": "Joy",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Let s make it a joyful night",
+      "swahili": "Hebu tuifanye usiku huu uwe wa shangwe",
+      "transliteration": "HeBU tu-IFanye uSIku huu uwe wa SHANGwe",
+      "category": "Joy",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Even my bad mood backed off",
+      "swahili": "Hata hali yangu mbaya imejiondoa",
+      "transliteration": "HAta HAli yaNGU mbaya i-me-jioNdoa",
+      "category": "Joy",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "I can breathe easier right now",
+      "swahili": "Naweza kupumua kwa urahisi sasa",
+      "transliteration": "NaWEza kuPUMUa kwa uRAhisi SA-za",
+      "category": "Joy",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "This moment tastes like victory",
+      "swahili": "Wakati huu una ladha ya ushindi",
+      "transliteration": "WaKA-ti huu u-na laDHA ya u-SHINdi",
+      "category": "Joy",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Your smile is contagious, wow",
+      "swahili": "Tabasamu lako linaambukiza, pole sana",
+      "transliteration": "TaBAsaMU laKO li-na-aMbi-ka-za, poLE sa-na",
+      "category": "Joy",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "I can only do weekends.",
+      "swahili": "Naweza tu wikendi, si nyinginezo.",
+      "transliteration": "NA-we-za TU wi-KEN-di, si NIN-go-ne-zo.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "What’s your best window to meet?",
+      "swahili": "Dirisha gani inafaa kwako kukutana?",
+      "transliteration": "DI-RI-SHA gani i-na-Faa kwa-koo KU-ku-ta-na?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "I’ll confirm once I’m free.",
+      "swahili": "Nitaithibitisha mara tu nitakapokuwa huru.",
+      "transliteration": "NI-ta-i-thi-bi-ti-SHA ma-ra TU ni-ta-ka-po-kuwa HU-RU.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Can we plan around traffic?",
+      "swahili": "Tupange ratiba tuzingatie foleni.",
+      "transliteration": "tu-PAN-ge ra-TI-ba tu-ZIN-gatie FO-le-ni.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Let’s lock the location too.",
+      "swahili": "Tukifunga muda, tuamue pia sehemu.",
+      "transliteration": "tu-KI-fuN-ga MU-da, tu-a-mue PI-a SEHEM-pu.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "I need a meeting point.",
+      "swahili": "Naomba pa kukutania, tafadhali.",
+      "transliteration": "na-OM-ba pa ku-ku-ta-na-ya, ta-fad-ha-li.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-09T02:18:14.580576"
+    },
+    {
+      "english": "Could we do it earlier?",
+      "swahili": "Tungeweza kukifanya mapema?",
+      "transliteration": "tuN-ge-we-za ku-KI-fa-ya ma-PEm-a?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-09T02:18:14.580576"
     }
   ],
-  "last_updated": "2026-12-08T05:33:18.799445"
+  "last_updated": "2026-12-09T02:18:14.580576"
 }
