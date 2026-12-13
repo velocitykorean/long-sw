@@ -24327,7 +24327,399 @@
       "transliteration": "TU-na-EO-za KU-KUBAL-Ia-na kwa TOU-FAU-TO, BA-do tu-KI-pen-Da-na.",
       "category": "Love",
       "generated_at": "2026-12-12T08:36:47.387643"
+    },
+    {
+      "english": "Hello, what’s your name again?",
+      "swahili": "Habari, naomba uniseme jina lako tena.",
+      "transliteration": "Ha-BA-ri, na-OM-ba u-i-se-me JI-na la-ko TEN-a.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Hi! How are you doing today?",
+      "swahili": "Habari, uko poa leo, vipi?",
+      "transliteration": "Ha-ba-ri, u-ko PÓA le-o, VI-pi?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Pleased to meet you, really!",
+      "swahili": "Nimefurahi sana kukutana nawe.",
+      "transliteration": "Ni-me-fu-ra-i SA-na ku-KU-ta-na na-we.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Do you prefer to use English?",
+      "swahili": "Unaongea Kiingereza unapenda au la?",
+      "transliteration": "U-na-an-go-ge-a KÍ-in-ge-re-za u-na-PEN-da au la?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "What brought you to this area?",
+      "swahili": "Ni nini kilikuleta hapa karibu?",
+      "transliteration": "Ni NI-ni ki-li-ku-le-ta HA-pa ka-RI-bu?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Are you waiting for someone?",
+      "swahili": "Unamsubiri mtu, au uko tu kupita?",
+      "transliteration": "U-nam-SI-bi-ri MU-tu, au u-ko tu ku-PI-ta?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Sorry, can I ask a question?",
+      "swahili": "Samahani, naomba kuuliza swali moja.",
+      "transliteration": "Sa-ma-ha-ni, na-OM-ba u-ku-li-za swa-li MO-ja.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I unwind by journaling gratitude.",
+      "swahili": "Ninatuliza akili kwa kuandika shukrani.",
+      "transliteration": "NINATULIZA akili kwa KUANDIKA SHUKRANI.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I like slow mornings with coffee.",
+      "swahili": "Napenda asubuhi zenye utulivu na kahawa.",
+      "transliteration": "NAPENDA asubuhi zenye UTULIVU na KAHAWA.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I try short DIY fixes at home.",
+      "swahili": "Najaribu kurekebisha vitu kwa DIY nyumbani kwa muda mfupi.",
+      "transliteration": "NAJARIBU kurekebisha VITU kwa DIY nyumbani kwa MUDA MFUPI.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I read poetry, then I breathe.",
+      "swahili": "Nakisoma mashairi, kisha napumua taratibu.",
+      "transliteration": "NAKISOMA MASH AIRI, KSHA napUMUA TARATIBU.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I bring a sketchbook to the park.",
+      "swahili": "Nabeba daftari la michoro hadi kwenye bustani.",
+      "transliteration": "NABEBa daftari la MIC H ORO hadi KWENYE bUSTANI.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I practice cooking smells, not just meals.",
+      "swahili": "Ninajaribu majaribio ya harufu za kupika, si chakula tu.",
+      "transliteration": "NINAJARIBU majaribio ya HARUFU za KU PIKa, si CHAKULA TU.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I enjoy making tea for neighbors.",
+      "swahili": "Naifurahia kutengeneza chai kwa majirani.",
+      "transliteration": "NAIFURAHIA kutengeneza CHAI kwa MAJIRANI.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I’m allowed to start over.",
+      "swahili": "Naweza kuanza upya, bila kujijudge.",
+      "transliteration": "NaWEza KUANza UPYA, biLA kujiJUDge.",
+      "category": "Growth",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Small practice counts, even on busy days.",
+      "swahili": "Kufanya kidogo bado ni ushindi, hata siku zikiwa nyingi.",
+      "transliteration": "KuFA nya KI dOgo bi bado NI USHINdi, haTA siKU ziKIWa nyingi.",
+      "category": "Growth",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I make room for learning mistakes.",
+      "swahili": "Nafungua nafasi kwa makosa ya kujifunza.",
+      "transliteration": "NaFUNgua NAfasi kwa maKOsa ya kuJIfunza.",
+      "category": "Growth",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I ask, then I try again today.",
+      "swahili": "Ninauliza, kisha najaribu tena leo.",
+      "transliteration": "NinAaLU za, KISHA naJARibu teNa LEo.",
+      "category": "Growth",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I choose the next step, not perfection.",
+      "swahili": "Ninachagua hatua inayofuata, si ukamilifu.",
+      "transliteration": "NinAchaGUa HATua iNAyo_fuA ta, si uKaMIli_fu.",
+      "category": "Growth",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I rest on purpose, then continue.",
+      "swahili": "Napumzika kwa makusudi, kisha naendelea.",
+      "transliteration": "NaPUMziKA kwa maKUSUdi, KISHA naENdea.",
+      "category": "Growth",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I track what worked, then repeat it.",
+      "swahili": "Ninaangalia kilichofanya kazi, kisha narudia.",
+      "transliteration": "NinaANgaLIa kiLiCHo FANya KAzi, KISHA naRUDia.",
+      "category": "Growth",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Forecast says storms later, okay?",
+      "swahili": "Utabiri unasema radi baadaye, sawa?",
+      "transliteration": "Utabiri UNASEMA radi baadaye, SAWA?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "These clouds look heavy today.",
+      "swahili": "Mawingu haya yanaonekana mazito leo.",
+      "transliteration": "Mawingu haya yanaonekana MAZITO leo.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "My phone says it will cool down.",
+      "swahili": "Simu yangu inaonyesha itapoa.",
+      "transliteration": "Simu yangu INAonyesha itapoa.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Is the air too dusty for you?",
+      "swahili": "Hewa ina vumbi sana kwako?",
+      "transliteration": "Hewa INA vumbi sana kwako?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I can hear rain in the distance.",
+      "swahili": "Naweza kusikia mvua mbali.",
+      "transliteration": "Naweza kusikia MVUA mbali.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "The wind is changing direction, wow.",
+      "swahili": "Upepo umebadilisha mwelekeo, ajabu.",
+      "transliteration": "Upepo umebadilisha mwelekeo, AJABU.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Sun and shade, what a mix!",
+      "swahili": "Jua na kivuli, mchanganyiko gani!",
+      "transliteration": "Jua na kivuli, Mchanganyiko gani!",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I won't quit mid-sentence.",
+      "swahili": "Sitaacha katikati ya sentensi.",
+      "transliteration": "Si-TA-a-cha ka-TI-KA-ty na SEN-ten-si.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "When I stall, I reset gently.",
+      "swahili": "Nikipata kikwazo, nasimama kidogo kisha kurudi.",
+      "transliteration": "Ni-ki-PÁ-ta KIW-ká-zo, na-SI-MA-ma ki-do-go kisha ku-RI-di.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I keep my word to myself.",
+      "swahili": "Naweka ahadi yangu kwangu nisimame.",
+      "transliteration": "Na-WE-ka A-HI-di ya-NGU kwa-NGU ni-si-MA-me.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I show up, even unmotivated.",
+      "swahili": "Najitokeza, hata moyo wangu ukiwa haupo.",
+      "transliteration": "Na-JI-to-ke-za, ha-ta MO-yo wa-Ngu u-ki-wa hau-po.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I can carry this moment.",
+      "swahili": "Naweza kubeba wakati huu.",
+      "transliteration": "Na-We-za ku-BE-ba WA-kty huu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I practice consistency, not mood.",
+      "swahili": "Ninaweka bidii kila siku, si hisia tu.",
+      "transliteration": "Na-na-VE-ka bi-DII kila SI-ku, si hi-SI-a tu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I turn struggle into fuel.",
+      "swahili": "Nageuza maumivu kuwa mafuta ya kuendelea.",
+      "transliteration": "Na-GEU-za MA-au-MI-vo ku-wa MA-fa-ta ya ku-en-de-le-a.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Call someone you miss today",
+      "swahili": "Nipigie simu mtu unayemkosa leo",
+      "transliteration": "NIPIGIE simu mtu unayemKOSA leo",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Take one deep breath, forgive",
+      "swahili": "Chukua pumzi moja, samehe moyo wako",
+      "transliteration": "CHAkuA PUmiZI moja, saMEHE moYo wako",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Say yes to a small adventure",
+      "swahili": "Sema ndiyo kwa tukio dogo la kufurahisha",
+      "transliteration": "SEma ndiyo kwa TUkiO dogo la kuFURAHISHA",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Step outside and let air in",
+      "swahili": "Toka nje, acha hewa iingie moyoni",
+      "transliteration": "TOka nje, Acha HEWA iingie moYONi",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Write one sentence that feels true",
+      "swahili": "Andika sentensi moja inayohisi kweli",
+      "transliteration": "ANdika senTENsi moja iNAYohisi kweli",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Make tea, and enjoy the smell",
+      "swahili": "Tengeneza chai, furahia harufu yake",
+      "transliteration": "TENgenEza chai, FUraHIA haRUfu yake",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Dance for one song, no pressure",
+      "swahili": "Cheza densi kwa wimbo mmoja, bila shinikizo",
+      "transliteration": "cheZA densi kwa WI mbo mmoja, bila shiNIKizo",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "What time do you serve breakfast?",
+      "swahili": "Mnasema chakula cha asubuhi kwa saa ngapi?",
+      "transliteration": "MnA-se-ma chA-ku-la cha a-su-buhi kwa saa ngA-pi?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Can I get halal meat, please?",
+      "swahili": "Naomba nyama ya halal, tafadhali.",
+      "transliteration": "Na-o-mba nyA-ma ya ha-lal, ta-fa-dha-li.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Do you have vegan options today?",
+      "swahili": "Mnazo chaguo za vegan leo?",
+      "transliteration": "Mna-zo cha-gu-o za ve-gan le-o?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Is there a quiet place to sit?",
+      "swahili": "Kuna sehemu tulivu ya kukaa?",
+      "transliteration": "Ku-na se-he-mu tu-li-vu ya ku-kaa?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Could we get separate checks, please?",
+      "swahili": "Tunaweza kulipia kwa bili tofauti, tafadhali?",
+      "transliteration": "Tu-na-we-za ku-li-pi-a kwa bi-li tu-fa-to, ta-fa-dha-li?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Do you offer table water or bottled?",
+      "swahili": "Mna maji ya mezani au chupa?",
+      "transliteration": "Mna ma-ji ya me-za-ni au chu-pa?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "I’ll take the fish, no spicy.",
+      "swahili": "Nita chukua samaki, bila pilipili nyingi.",
+      "transliteration": "Ni-ta chu-ku-a sa-ma-ki, bi-la pi-li-pi-li nyingi.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Is there free breakfast for guests?",
+      "swahili": "Kuna kifungua kinywa cha bure kwa wageni?",
+      "transliteration": "KuNa kiFIku chaNya wa BURe kwa WAgeni?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Can I have a late breakfast instead?",
+      "swahili": "Naweza kupata kifungua kinywa cha marehemu?",
+      "transliteration": "Naweza kuPATA kiFIku chaNya cha maRehemu?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "What time does the pool open?",
+      "swahili": "Bwawa la kuogelea linafunguliwa saa ngapi?",
+      "transliteration": "BWAWA la kuOgeeLEA linaFUNguliwa saa NGAPI?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Do you have towels available at reception?",
+      "swahili": "Mna taulo kwenye mapokezi?",
+      "transliteration": "Mna TAUlo kwenye maPOKezi?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Is there a restaurant on-site for dinner?",
+      "swahili": "Mna mgahawa hapa kwa chakula cha jioni?",
+      "transliteration": "Mna MGaHAAwa hapa kwa CHAkuLa cha JOni?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Can I order room service now, please?",
+      "swahili": "Naweza kuagiza huduma ya chumbani sasa?",
+      "transliteration": "Naweza kuAGIza HUduma ya CHUMbani SAza?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "How do I access the WiFi network?",
+      "swahili": "Ninawezaje kuingia kwenye mtandao wa WiFi?",
+      "transliteration": "NaNWezaJe kuINGia kwenye mtANDAno wa WI-fi?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T06:45:29.537067"
     }
   ],
-  "last_updated": "2026-12-12T08:36:47.387643"
+  "last_updated": "2026-12-13T06:45:29.537067"
 }
