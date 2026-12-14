@@ -24719,7 +24719,399 @@
       "transliteration": "NaNWezaJe kuINGia kwenye mtANDAno wa WI-fi?",
       "category": "Hotel & Accommodation",
       "generated_at": "2026-12-13T06:45:29.537067"
+    },
+    {
+      "english": "Slow down, your mind will catch up.",
+      "swahili": "Punguza mwendo, akili yako itafuatana.",
+      "transliteration": "PuNguza mweNDo, aKILI yaKO itaFUAtana.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I let time do its work.",
+      "swahili": "Naacha muda ufanye kazi yake.",
+      "transliteration": "NaAcha MUda uFANye KAzi yaKE.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "Stay gentle, even when it takes longer.",
+      "swahili": "Uwe mpole, hata ikichelewa.",
+      "transliteration": "Uwe mPOle, haTA iKIchelewa.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "No skipping, I’ll follow the process.",
+      "swahili": "Sitakimbilia, nitafuata mchakato.",
+      "transliteration": "SiTAkimbilia, niTAfuata mCHAKAto.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I pause until my thoughts settle.",
+      "swahili": "Naacha mawazo yangu yatulie.",
+      "transliteration": "NaAcha maAwoZO yaNGu yaTULie.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I don’t force answers today.",
+      "swahili": "Sili lazima kupata majibu leo.",
+      "transliteration": "SiLI laZIMA paTWA maJIBU leO.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I can handle delays without snapping.",
+      "swahili": "Ninaweza kuvumilia kuchelewa bila kukasirika.",
+      "transliteration": "NiNAweza kuvUMilia kUCHElewa biLA kuKASIRika.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I’m in, let’s do it",
+      "swahili": "NIKO ndani, tuifanye sasa",
+      "transliteration": "NIKO IN-DA, tu-i-FA-NYE SA-sa",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "That feels fair to me",
+      "swahili": "Hiyo inaonekana ni sawa kwangu",
+      "transliteration": "HI-yo i-na-o-NE-ka ni SA-wa kwa-ngu",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I can’t go along with that",
+      "swahili": "Siwezi kuambatana na hilo",
+      "transliteration": "si-WSI-ki ku-am-ba-ta-na na HI-lo",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "You make sense, I’ll try",
+      "swahili": "Wapaswa una maana, nitajaribu",
+      "transliteration": "wa-PA-swa u-na ma-A-na, ni-ta-ja-RI-bu",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I disagree, and here’s why",
+      "swahili": "Na-pinga, na nitakueleza sababu",
+      "transliteration": "NA-pin-ga, na ni-ta-ku-e-LE-za SA-bu-bu",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "Let’s agree on the basics",
+      "swahili": "Tukubaliane mambo ya msingi kwanza",
+      "transliteration": "tu-ku-ba-li-a-ne ma-mbo ya MI-si-ki kwanza",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I like the idea, but wait",
+      "swahili": "Ninaipenda, lakini subiri kidogo",
+      "transliteration": "ni-na-PI-nda, la-ki-ni su-BI-ri ki-di-ko-go",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I ask better questions, not just answers.",
+      "swahili": "Nauliza maswali bora, si majibu tu.",
+      "transliteration": "Nauliza MASWALI bora, si MAJIBU tu.",
+      "category": "Creativity",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I make a mood board today, quick.",
+      "swahili": "Ninatengeneza bodi ya hisia leo, haraka.",
+      "transliteration": "Ninatengeneza BODI ya HIShia leo, haRAka.",
+      "category": "Creativity",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I switch mediums, same idea, new spark.",
+      "swahili": "Nabadili njia ya kuwasilisha, wazo lile lile, msukumo mpya.",
+      "transliteration": "Nabadili NJIA ya kuwasilisha, wazo lile LILE, msuKUMO mpya.",
+      "category": "Creativity",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I talk to strangers for fresh angles.",
+      "swahili": "Nazungumza na wageni, kupata pembe mpya.",
+      "transliteration": "NazuNGUMZA na waGENI, kuPAT A pembe MPYA.",
+      "category": "Creativity",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I turn one photo into ten ideas.",
+      "swahili": "Picha moja hunipa mawazo kumi.",
+      "transliteration": "PIcha MOja huNIPA MAwaZo KUMI.",
+      "category": "Creativity",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I draft on paper, then type fast.",
+      "swahili": "Naunda rasimu kwenye karatasi, kisha naandika haraka.",
+      "transliteration": "NAunda RASImu kwenye kaRATAsi, KISHA naANdika haRAka.",
+      "category": "Creativity",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I borrow a metaphor, then build meaning.",
+      "swahili": "Nakopa sitiari, kisha hujenga maana.",
+      "transliteration": "NAkopa siTIari, kisha huJENga maaNA.",
+      "category": "Creativity",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I feel my posture improving",
+      "swahili": "Ninahisi mkao wangu unaboreshwa",
+      "transliteration": "Na-Nahisi MA-KAO wangu un-a-BO-reSHWA",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "Squeeze, then release, smoothly",
+      "swahili": "Bonyeza, halafu toa kwa utulivu",
+      "transliteration": "BONyeza, HAFU ya-TO-a kwa u-tu-livu",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I train my legs for stairs",
+      "swahili": "Nafanya mazoezi ya miguu kwa ngazi",
+      "transliteration": "Na-FANya ma-ZOE-zi ya MI-guu kwa NGA-zi",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "No rush, I keep good rhythm",
+      "swahili": "Sikimbilii, nafuata mdundo mzuri",
+      "transliteration": "Si-KIM-bilii, na-FUA-ta MDUndo MZU-ri",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I focus on clean footwork",
+      "swahili": "Nazingatia hatua safi za miguu",
+      "transliteration": "Na-ZIN-gatIA HATUA SA-fi za MI-guu",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I carry my water bottle today",
+      "swahili": "Nabeba chupa yangu ya maji leo",
+      "transliteration": "Na-BEBA CHU-pa yangu ya MA-ji leo",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I stop early if form slips",
+      "swahili": "Naacha mapema ikiwa umbo linapotea",
+      "transliteration": "Na-A-cha ma-PE-ma ikiwa UM-bo lina-po-TE-a",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "Thank you for your steady presence.",
+      "swahili": "Asante kwa kuwa nawe daima,",
+      "transliteration": "Asante kwa kuwa nawe DAIMA,",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I’m grateful you got back to me.",
+      "swahili": "Nashukuru kwa kunijibu haraka,",
+      "transliteration": "Nashukuru kwa KUNIJIBU haraka,",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "Thanks for the reminder, it helped.",
+      "swahili": "Asante kwa kunikumbusha, imenisaidia sana,",
+      "transliteration": "Asante kwa kunikumbusha, ime-nisaidia SANA,",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "Thank you for handling that so calmly.",
+      "swahili": "Asante kwa kushughulikia hilo kwa utulivu,",
+      "transliteration": "Asante kwa kushughulikia HILO kwa utulivu,",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I appreciate you taking the extra step.",
+      "swahili": "Ninakushukuru kwa kuchukua hatua ya ziada,",
+      "transliteration": "Ninakushukuru kwa kuchukua HATUA ya ZIADA,",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "Thank you for keeping things moving.",
+      "swahili": "Asante kwa kufanya mambo yasonge mbele,",
+      "transliteration": "Asante kwa kufanya MAMBO yasonge mbele,",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "You made this less stressful for me.",
+      "swahili": "Umenifanya hii iwe nyepesi, sina msongo tena,",
+      "transliteration": "Umenifanya HII iwe nye-pesi, sina MSONGO tena,",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I’ve got this, even if messy.",
+      "swahili": "Naweza kufanya hili, hata kama si sawa kabisa.",
+      "transliteration": "NaWEza FAHya hiLi, HATA kaMA si SAWA kaBISA.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "My confidence grows with each attempt.",
+      "swahili": "Ujasiri wangu unaongezeka kila jaribio.",
+      "transliteration": "UJA-siri wangu u-na-oNGE-zeka KI-la ja-RIBio.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I speak slowly, and that’s power.",
+      "swahili": "Ninasema polepole, na hiyo ni nguvu.",
+      "transliteration": "Na-si-SE-ma po-lePO-le, na HIyo ni NGU-ngu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I can disagree respectfully.",
+      "swahili": "Naweza kutokubaliana kwa heshima.",
+      "transliteration": "NaWE-za ku-tO-ka-biLIA-na kwa HE-shi-ma.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I belong here, right now.",
+      "swahili": "Ninamudu kuwa hapa, sasa hivi.",
+      "transliteration": "Ni-na-MU-du ku-wa HA-pa, SA-sa hi-vi.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I’m allowed to take up space.",
+      "swahili": "Ninaruhusiwa kuchukua nafasi.",
+      "transliteration": "Na-na-ru-HU-siwa ku-CHU-ka A-nafa-si.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I make room for my own needs.",
+      "swahili": "Napa nafasi kwa mahitaji yangu.",
+      "transliteration": "Na-pa NA-fasi kwa ma-HI-ta-ji yangu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I'm having trouble with my vision",
+      "swahili": "Ninaona mambo yamechanganyikiwa ghafla",
+      "transliteration": "NinaONA mambo yaMEchanganyika ghafla",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "My face is drooping, call now",
+      "swahili": "Uso wangu unalegea, piga simu sasa",
+      "transliteration": "Uso wangu unaLEGEA, piga SIMU saSA",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I think I'm having a stroke",
+      "swahili": "Nadhani napata kiharusi",
+      "transliteration": "Nadhani NApata KIhariSU",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "Can someone help me stand up safely",
+      "swahili": "Mnaweza kunisaidia nisimsimame salama",
+      "transliteration": "Mnaweza kuniSAidia niSIMsiMAME saLAMA",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I'm confused, I need urgent help",
+      "swahili": "Nimechanganyikiwa, nahitaji msaada wa dharura",
+      "transliteration": "Nimechanganyika, naHItaji MSAADA wa dharUra",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "My lips are turning pale or gray",
+      "swahili": "Midomo yangu inageuka rangi ya kijivu",
+      "transliteration": "MIdomo yangu inaGEUKA rangi ya KIjivu",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I feel numb on one side",
+      "swahili": "Nina ganzi upande mmoja wa mwili",
+      "transliteration": "NaNaa ganzi UUpande MMOja wa mWILI",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I notice tension, then let it go.",
+      "swahili": "Naona mkazo, kisha nauachilia.",
+      "transliteration": "Naona MAKUZO, kisha NAUACHILIA.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I can be calm even while busy.",
+      "swahili": "Naweza kuwa tulivu hata nikiwa na shughuli.",
+      "transliteration": "Naweza kuwa TULIVU hata NIKIWA na SHUGHULI.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "My pace is gentle, not forced.",
+      "swahili": "Kasi yangu ni laini, si ya kulazimisha.",
+      "transliteration": "KASI yangu ni LAINI, si ya kuLazimisha.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I soften my gaze, let go.",
+      "swahili": "Ninailegeza macho yangu, naiachilia.",
+      "transliteration": "NinaIegeza MAAcho yangu, naIAchilia.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "I choose one thing, then breathe.",
+      "swahili": "Ninakubali jambo moja, kisha naendelea kupumua.",
+      "transliteration": "Ninakubali JAMBO moja, kisha naENDELEA kupUMUA.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "Right now, I’m safe to rest.",
+      "swahili": "Sasa, niko salama kupumzika.",
+      "transliteration": "Sasa, NIKO salama kuPUMZIKA.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T06:57:09.352013"
+    },
+    {
+      "english": "Let tomorrow wait, I’m here.",
+      "swahili": "Kesho naisubiri, mimi niko hapa.",
+      "transliteration": "KESHO naIisubiri, mimi NIKO HAPA.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T06:57:09.352013"
     }
   ],
-  "last_updated": "2026-12-13T06:45:29.537067"
+  "last_updated": "2026-12-14T06:57:09.352013"
 }
