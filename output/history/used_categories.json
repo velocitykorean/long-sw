@@ -1479,7 +1479,39 @@
     {
       "category": "Coffee Shop & Bakery",
       "date": "2026-12-25"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Joy",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Forgiveness",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Positive Life",
+      "date": "2026-12-26"
     }
   ],
-  "last_updated": "2026-12-25T21:50:27.154371"
+  "last_updated": "2026-12-26T20:40:10.020931"
 }
