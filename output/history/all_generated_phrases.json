@@ -31775,7 +31775,399 @@
       "transliteration": "NINARUDISHA ujumbe kwa SUBIRA",
       "category": "Happiness",
       "generated_at": "2026-12-29T22:36:38.946647"
+    },
+    {
+      "english": "Thanks for jumping in right away.",
+      "swahili": "Asante kwa kujituma mara moja.",
+      "transliteration": "Asante kwa kujituma maRA MOJA.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I’m grateful for your calm, practical help.",
+      "swahili": "Nina shukrani kwa msaada wako wa utulivu na vitendo.",
+      "transliteration": "Nina SHUKRANI kwa MSAADA wako wa utulivu na VIṬENDO.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Thanks for the clear next steps.",
+      "swahili": "Asante kwa hatua zinazofuata zilizo wazi.",
+      "transliteration": "Asante kwa HATUA zinazofuata ZILIZO wazi.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "You saved me time today, thank you.",
+      "swahili": "Ulinipa muda leo, asante.",
+      "transliteration": "Ulinipa MUDA leo, asante.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I really needed your support today.",
+      "swahili": "Niliuhitaji sana msaada wako leo.",
+      "transliteration": "NiliuHITAJI SAna msaada wako LEO.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Thanks for helping me think clearly.",
+      "swahili": "Asante kwa kunisaidia kufikiri kwa uwazi.",
+      "transliteration": "Asante kwa kuNISAidia kufikirI kwa UWAZI.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I’m thankful you kept it confidential.",
+      "swahili": "Nina shukrani kwa kuwa ulilihifadhi siri.",
+      "transliteration": "Nina SHUKRANI kwa kuwa uliLIHifadhi SIRI.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "How much is a night here?",
+      "swahili": "Bei ya usiku ni kiasi gani hapa?",
+      "transliteration": "Bei ya usiku ni kiasi GANI hapa?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Where can I leave my luggage?",
+      "swahili": "Ninaweza kuacha mizigo wapi?",
+      "transliteration": "Ninaweza kuacha MIZIGO wapi?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Do you have an elevator in the hotel?",
+      "swahili": "Mna lifti hapa hotelini?",
+      "transliteration": "Mna LIFTI hapa HOTELINI?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Is parking covered or open-air?",
+      "swahili": "Maegesho ni ya ndani au nje?",
+      "transliteration": "MAEGESHO ni ya NDANI au nje?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Can I get a room near the lobby?",
+      "swahili": "Nipatie chumba karibu na mapokezi, tafadhali.",
+      "transliteration": "Nipatie chumba KARIBU na MApokezi, tafadhali.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Do you offer breakfast for children?",
+      "swahili": "Mna kifungua kinywa kwa watoto?",
+      "transliteration": "Mna KIFUNGUA kinywa kwa WATOTO?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Do you have an ATM nearby?",
+      "swahili": "Kuna mashine ya kutoa fedha karibu?",
+      "transliteration": "Kuna MASHINE ya kutoa FEDHA karibu?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I build skills one repetition",
+      "swahili": "Ninajenga ujuzi kwa kurudia mara moja,",
+      "transliteration": "nina JENGA UJUZI kwa ku RUDIA mara MOJA,",
+      "category": "Growth",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "My effort makes me stronger",
+      "swahili": "Juhudi zangu zinaniongezea nguvu,",
+      "transliteration": "JUHUDI zangu zi na ONGEZEA NGUVU,",
+      "category": "Growth",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I learn even in the messy middle",
+      "swahili": "Nina jifunza hata katikati ya kuchanganyika,",
+      "transliteration": "na nA JIFUNZA hata ka TIKATI ya ku CHANGANYIKA,",
+      "category": "Growth",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Today I move forward with kindness",
+      "swahili": "Leo naenda mbele kwa upole,",
+      "transliteration": "LEO na ENDA mbele kwa u POLE,",
+      "category": "Growth",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I celebrate small wins, right now",
+      "swahili": "Naisherehekea ushindi mdogo, sasa,",
+      "transliteration": "nai SHEREHEKA u SHINDI MDOgo, SA sasa,",
+      "category": "Growth",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I ask what I need next",
+      "swahili": "Nauliza ninachohitaji kinachofuata,",
+      "transliteration": "na U LIZA ni na CHO HITAJI ki na CHO FUATA,",
+      "category": "Growth",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I practice, then I adjust",
+      "swahili": "Ninapiga mazoezi, kisha na rekebisha,",
+      "transliteration": "ni na PIGA ma ZOEzi, kisha na re KE BISHA,",
+      "category": "Growth",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I deserve to speak up today.",
+      "swahili": "Naustahili kuongea leo.",
+      "transliteration": "Naustahili kuongea LEO.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I can be calm and direct.",
+      "swahili": "Ninaweza kuwa mtulivu na moja kwa moja.",
+      "transliteration": "Ninaweza kuwa M-TULIVU na moja kwa moja.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "My presence changes the room.",
+      "swahili": "Uwepo wangu hubadilisha chumba.",
+      "transliteration": "UWEPO wangu hubadilisha CHUMBA.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I can handle feedback without breaking.",
+      "swahili": "Ninaweza kushika maoni bila kuvunjika.",
+      "transliteration": "Ninaweza KUSHIKA maoni bila kuvunjika.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I don’t shrink when I disagree.",
+      "swahili": "Sipungui ninapokataa.",
+      "transliteration": "Sipungui ninapokATAA.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I trust myself to choose well.",
+      "swahili": "Naamini najiamini kuchagua vizuri.",
+      "transliteration": "NaAMINI naJIAMINI kuchagua VIZURI.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I keep it simple and true.",
+      "swahili": "Ninaweka mambo rahisi na ya kweli.",
+      "transliteration": "Ninaweka mambo RA-HISI na ya KWELI.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Do you have low-sugar options?",
+      "swahili": "Mna chaguo la chakula lenye sukari kidogo?",
+      "transliteration": "Mna CHAGUO la CHakula lenye SUkari KIDogo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I want it mild, please.",
+      "swahili": "Naomba iwe ya pilipili kidogo.",
+      "transliteration": "NaOMba iwe ya pilipili kiDogo.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Can you recommend a best-seller?",
+      "swahili": "Unaweza kunipendekezea kinachouzwa zaidi?",
+      "transliteration": "UnaWEza kuNipendeKEzea kInachoUzwa ZAidi?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Is there a broth or soup first?",
+      "swahili": "Mna supu au mchuzi wa mwanzo?",
+      "transliteration": "Mna SUpu au mCHUzi wa MWANzo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Does this include rice or fries?",
+      "swahili": "Hiki kinajumuisha wali au chipsi?",
+      "transliteration": "HIki kiNameJUMHisha waLI au chipsi?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I’ll take the grilled chicken, thanks.",
+      "swahili": "Nitaomba kuku wa kuchoma, asante.",
+      "transliteration": "NitaOMba KUku wa kuCHOma, aSANte.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "What’s your most filling option?",
+      "swahili": "Ni chaguo gani lililojaa zaidi?",
+      "transliteration": "Ni CHAGUO gani liLILOjaa ZAidi?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I need help breathing right now",
+      "swahili": "Naomba msaada wa kupumua sasa",
+      "transliteration": "NaOMBA MSAADA wa kuPUMUA SAza",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "My breathing is getting worse fast",
+      "swahili": "Kupumua kwangu kunazidi kuwa mbaya haraka",
+      "transliteration": "kuPUMUA kwaNGU kuNAziDI kuwa mbAYA haRAka",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Call emergency, I might drown",
+      "swahili": "Piga simu ya dharura, naweza kuzama",
+      "transliteration": "PIga SIMU ya dhAruRa, naWEza kuZAMA",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I swallowed water and I’m choking",
+      "swahili": "Nimekumeza maji, naanza kukosa hewa",
+      "transliteration": "NiMEkuMEza MAji, naANza kuKOSA HEwa",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I think I’m choking on food",
+      "swahili": "Nadhani ninakabwa na chakula",
+      "transliteration": "NaDHANI niNAkaBWA na chaKULA",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I have severe stomach cramps",
+      "swahili": "Nina maumivu makali ya tumbo",
+      "transliteration": "NiNA maUMiVu maKAli ya TUMbo",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I might have food poisoning",
+      "swahili": "Huenda nina sumu ya chakula",
+      "transliteration": "HUenDA niNA suMU ya chaKULA",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "How’s the weather treating you today?",
+      "swahili": "Hali ya hewa inakutendeaje leo?",
+      "transliteration": "Hali ya hewa inakutendeaje LEO?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Looks like the morning mist is lifting.",
+      "swahili": "Inaonekana ukungu wa asubuhi unainuka taratibu.",
+      "transliteration": "Inaonekana UKUNGU wa ASUBUHI unainuka TARATIBU.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "That sky looks too bright to be real.",
+      "swahili": "Mbingu zinaonekana angavu sana, kana kwamba si za kweli.",
+      "transliteration": "MBINGU zinaonekana angavu SANA, kana kwamba si ZA KWELI.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I can smell wood smoke nearby.",
+      "swahili": "Ninanusa moshi wa kuni hapa karibu.",
+      "transliteration": "Ninanusa MOSHI wa KUNI HAPA karibu.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Are we in for a surprise shower?",
+      "swahili": "Tutapata mvua ya ghafla muda si mrefu?",
+      "transliteration": "Tutapata MvUA ya GHAFla MUDA si MREFU?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "The air is cooler near the shade.",
+      "swahili": "Hewa ipo baridi kidogo kule karibu na kivuli.",
+      "transliteration": "HEWA ipo BARIDI kidogo KULE karibu na KIVULI.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "My glasses keep fogging up.",
+      "swahili": "Miwani yangu inaganda mvuke kila mara.",
+      "transliteration": "MIWANI yangu inaganda MVUKE kila MARA.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Hi! What brings you here tonight?",
+      "swahili": "Haya! Nini kinakuletea hapa usiku wa leo?",
+      "transliteration": "HAYA! NINI KINAKULETEA HAPA USIKU WA LEO?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Hey, I’m Alex, nice meeting you.",
+      "swahili": "Habari, mimi ni Alex, nafurahi kukutana nawe.",
+      "transliteration": "HABARI, MIMI NI ALEX, NAFURIHI KUKUTANA NAWE.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Do you mind if I join in?",
+      "swahili": "Unajali nikijiunga na ninyi?",
+      "transliteration": "UNAJALI NIKIJIUNGA NA NYINYI?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Would you like to say hello first?",
+      "swahili": "Ungependa kusema salamu kwanza?",
+      "transliteration": "UNGEPENDA KUSEMA SALAMU KWANZA?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "I like your energy, hi there!",
+      "swahili": "Ninapenda nishati yako, habari!",
+      "transliteration": "NINAPENDA NISHATI YAKO, HABARI!",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Sorry, can I shake your hand?",
+      "swahili": "Samahani, naweza kukushika mkono?",
+      "transliteration": "SAMAHANI, NAEWEZA KUKUSHIKA MKONO?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T22:41:52.121772"
+    },
+    {
+      "english": "Where are you headed after this?",
+      "swahili": "Unaelekea wapi baada ya hii?",
+      "transliteration": "UNAELENDEA WAPI BAADA YA HII?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T22:41:52.121772"
     }
   ],
-  "last_updated": "2026-12-29T22:36:38.946647"
+  "last_updated": "2026-12-30T22:41:52.121772"
 }
