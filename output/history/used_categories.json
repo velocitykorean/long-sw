@@ -1671,7 +1671,39 @@
     {
       "category": "Coffee Shop & Bakery",
       "date": "2026-12-31"
+    },
+    {
+      "category": "Kindness",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Patience",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Forgiveness",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Positive Life",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2027-01-01"
     }
   ],
-  "last_updated": "2026-12-31T22:29:34.758290"
+  "last_updated": "2027-01-01T22:33:20.391024"
 }
